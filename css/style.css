@@ -1,0 +1,140 @@
+/* =========================================
+   ESTILOS COMPARTIDOS (Index y Contacto)
+   ========================================= */
+body {
+    background-color: #1e1e1e;
+    color: #d4d4d4;
+    font-family: monospace;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 20px;
+    line-height: 1.5;
+}
+
+header {
+    border-bottom: 1px solid #444;
+    padding-bottom: 15px;
+    margin-bottom: 30px;
+}
+
+nav a {
+    color: #4ec9b0;
+    text-decoration: none;
+    font-size: 18px;
+    margin-right: 10px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+h1 {
+    color: #569cd6;
+}
+
+h2 {
+    color: #dcdcaa;
+    margin-top: 0;
+}
+
+footer {
+    margin-top: 40px;
+    padding-top: 15px;
+    border-top: 1px solid #444;
+    color: #6a9955;
+    text-align: center;
+}
+
+/* =========================================
+   ESTILOS EXCLUSIVOS DE INDEX.HTML
+   ========================================= */
+.comentario {
+    color: #6a9955;
+}
+
+.palabra-clave {
+    color: #569cd6;
+    font-weight: bold;
+}
+
+.texto {
+    color: #ce9178;
+}
+
+.caja-codigo {
+    background-color: #252526;
+    border-left: 4px solid #4ec9b0;
+    padding: 15px;
+    margin-top: 10px;
+}
+
+.caja-codigo p {
+    margin: 5px 0;
+}
+
+.tarjeta {
+    background-color: #252526;
+    border: 1px solid #333;
+    padding: 15px;
+    margin-top: 15px;
+}
+
+.tarjeta h3 {
+    color: #ce9178;
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
+
+.etiqueta {
+    background-color: #1e1e1e;
+    color: #4ec9b0;
+    border: 1px solid #4ec9b0;
+    padding: 2px 6px;
+    font-size: 12px;
+}
+
+/* =========================================
+   ESTILOS EXCLUSIVOS DE CONTACTO.HTML
+   ========================================= */
+.formulario {
+    background-color: #252526;
+    border: 1px solid #333;
+    padding: 25px;
+}
+
+.formulario label {
+    display: block;
+    color: #569cd6;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.formulario input,
+.formulario select,
+.formulario textarea {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #1e1e1e;
+    color: #d4d4d4;
+    border: 1px solid #444;
+    padding: 10px;
+    font-family: monospace;
+    font-size: 14px;
+}
+
+.formulario button {
+    margin-top: 20px;
+    background-color: #4ec9b0;
+    color: #1e1e1e;
+    border: none;
+    padding: 12px 20px;
+    font-family: monospace;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.formulario button:hover {
+    background-color: #3da892;
+}
+
